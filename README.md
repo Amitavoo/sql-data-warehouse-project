@@ -1,28 +1,50 @@
 # Data Warehouse and Analytics Project
 
-Welcome to the Data Warehouse and analytics Project repository!
-This project demonstrates a cmprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights, Designed as a portfolio project highlights industry best practices in data engineering and analytics..
+An end-to-end data warehousing and analytics solution built using **Microsoft SQL Server**, demonstrating data integration, ETL processes, data cleansing, and SQL-based business intelligence.
 
-# Project Requirements:
-## Building the Data Warehouse(Data Engineering)
+## 🎯 Project Objective
 
-### Objective
+Develop a centralized data warehouse by integrating sales data from ERP and CRM systems to support analytical reporting and data-driven decision-making.
 
-Develop a modern data warehouse using Sql Server to consolidated sales data, enabling analytical reporting and informed  decision-making.
+## ⚙️ Data Engineering
 
-### Specifications:
-- Data Sources: Import data from two systems (ERP and CRM) provided as CSV files.
-- Data Quality: Cleanse and data quality issues prior to analysis 
-- Integration: Combine both sources into a single, user-friendly data model designed for analytical queries
-- Scope: Focus on the  latest dataset only; historization of data is not required
-- Documentation: Provide clear documentation of the data model to support both bussiness stakeholders and analytical teams.
+- **Data Sources:** ERP and CRM datasets in CSV format.
+- **Data Cleaning:** Handle missing values, duplicates, and inconsistencies.
+- **Data Integration:** Combine multiple sources into a unified data model.
+- **Data Warehouse:** Build and manage the warehouse using SQL Server.
+- **Scope:** Focus on the latest dataset without historical data tracking.
+- **Documentation:** Document the architecture, data model, and ETL workflow.
 
-## BI: Analytics & Reporting(Data Analytics)
+## 📊 Data Analytics & BI
 
-### Objective
-Develop SQL-based analytics to deliver detailed insights into:
+Develop SQL-based analytics to explore:
 
-- Customer Behavior
-- Product Performance
-- Sales Trends
-  These insights empower stakeholders with key busines metrics, enabling strategic decision-making.
+- **Customer Behavior:** Purchasing patterns, segmentation, and customer value.
+- **Product Performance:** Best-selling products, revenue, and product trends.
+- **Sales Trends:** Revenue growth, sales patterns, and business performance.
+
+## 🛠️ Tech Stack
+
+- Microsoft SQL Server
+- SQL
+- CSV
+- SQL Server Management Studio (SSMS)
+- Git & GitHub
+
+## 📈 Expected Outcomes
+
+- Centralized and reliable data warehouse.
+- Clean and integrated datasets.
+- Structured analytical data model.
+- Business insights through SQL queries.
+- Data-driven decision-making support.
+
+## 👨‍💻 Author
+
+**Amitava Mondal**
+
+GitHub: [@Amitavoo](https://github.com/Amitavoo)
+
+---
+
+*Transforming raw data into meaningful business insights.*
